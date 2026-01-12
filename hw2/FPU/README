@@ -1,0 +1,4 @@
+1. three commands: 02_run_fp_sub, 03_run_fp_mul and 04_run_fp_cvt.
+2. each has 4 patterns, each pattern has 10000 sets of numbers.
+3. doesn't consider the output value when overflow = 1.
+4. if the calculation result is 0, need to double check, since we need to set the 0 as +0 in IEEE754 (?)

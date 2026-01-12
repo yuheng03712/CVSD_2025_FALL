@@ -1,0 +1,5 @@
+`include "../01_RTL/IOTDF.v"
+`include "../01_RTL/F_funct.v"
+`include "../01_RTL/circular_shifter.v"
+`include "../01_RTL/odd_even_sort.v"
+`include "../01_RTL/CRC.v"

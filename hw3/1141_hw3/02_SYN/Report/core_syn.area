@@ -1,0 +1,116 @@
+ 
+****************************************
+Report : area
+Design : core
+Version: U-2022.12
+Date   : Mon Nov  3 00:59:16 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+    sram_512x8 (File: /home/raid7_1/user14/r4k41022/CVSD/hw3/1141_hw3/sram_512x8/sram_512x8_slow_syn.db)
+
+Number of ports:                         1489
+Number of nets:                         21806
+Number of cells:                        19626
+Number of combinational cells:          16319
+Number of sequential cells:              3256
+Number of macros/black boxes:               8
+Number of buf/inv:                       3196
+Number of references:                     215
+
+Combinational area:             200393.345521
+Buf/Inv area:                    17367.796765
+Noncombinational area:          103546.493528
+Macro/Black Box area:           247583.093750
+Net Interconnect area:         2039250.499359
+
+Total cell area:                551522.932799
+Total area:                    2590773.432158
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area                 Local cell area
+                                  --------------------  ------------------------------------- 
+Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-    Black-
+                                  Total        Total    national     national     boxes        Design
+--------------------------------  -----------  -------  -----------  -----------  -----------  -----------------------
+core                              551522.9328    100.0   80497.4972   66636.5299  247583.0938  core
+u_conv/u_P0/genblk1[0].u_mult_pipe/U1
+                                    4106.0106      0.7    3238.6392     867.3714       0.0000  core_DW_mult_pipe_J1_35
+u_conv/u_P0/genblk1[1].u_mult_pipe/U1
+                                    3995.6796      0.7    3068.8992     926.7804       0.0000  core_DW_mult_pipe_J1_0
+u_conv/u_P0/genblk1[2].u_mult_pipe/U1
+                                    4268.9610      0.8    3360.8520     908.1090       0.0000  core_DW_mult_pipe_J1_1
+u_conv/u_P0/genblk1[3].u_mult_pipe/U1
+                                    4711.9824      0.9    3584.9088    1127.0736       0.0000  core_DW_mult_pipe_J1_2
+u_conv/u_P0/genblk1[4].u_mult_pipe/U1
+                                    4542.2424      0.8    3415.1688    1127.0736       0.0000  core_DW_mult_pipe_J1_3
+u_conv/u_P0/genblk1[5].u_mult_pipe/U1
+                                    4486.2282      0.8    3386.3130    1099.9152       0.0000  core_DW_mult_pipe_J1_4
+u_conv/u_P0/genblk1[6].u_mult_pipe/U1
+                                    4357.2258      0.8    3262.4028    1094.8230       0.0000  core_DW_mult_pipe_J1_5
+u_conv/u_P0/genblk1[7].u_mult_pipe/U1
+                                    4564.3086      0.8    3474.5778    1089.7308       0.0000  core_DW_mult_pipe_J1_6
+u_conv/u_P0/genblk1[8].u_mult_pipe/U1
+                                    4138.2612      0.8    3101.1498    1037.1114       0.0000  core_DW_mult_pipe_J1_7
+u_conv/u_P1/genblk1[0].u_mult_pipe/U1
+                                    4092.4314      0.7    3235.2444     857.1870       0.0000  core_DW_mult_pipe_J1_8
+u_conv/u_P1/genblk1[1].u_mult_pipe/U1
+                                    3851.4006      0.7    2958.5682     892.8324       0.0000  core_DW_mult_pipe_J1_9
+u_conv/u_P1/genblk1[2].u_mult_pipe/U1
+                                    4099.2210      0.7    3308.2326     790.9884       0.0000  core_DW_mult_pipe_J1_10
+u_conv/u_P1/genblk1[3].u_mult_pipe/U1
+                                    4576.1904      0.8    3428.7480    1147.4424       0.0000  core_DW_mult_pipe_J1_11
+u_conv/u_P1/genblk1[4].u_mult_pipe/U1
+                                    4521.8736      0.8    3404.9844    1116.8892       0.0000  core_DW_mult_pipe_J1_12
+u_conv/u_P1/genblk1[5].u_mult_pipe/U1
+                                    4518.4788      0.8    3342.1806    1176.2982       0.0000  core_DW_mult_pipe_J1_13
+u_conv/u_P1/genblk1[6].u_mult_pipe/U1
+                                    4593.1644      0.8    3450.8142    1142.3502       0.0000  core_DW_mult_pipe_J1_14
+u_conv/u_P1/genblk1[7].u_mult_pipe/U1
+                                    4509.9918      0.8    3457.6038    1052.3880       0.0000  core_DW_mult_pipe_J1_15
+u_conv/u_P1/genblk1[8].u_mult_pipe/U1
+                                    4253.6844      0.8    3177.5328    1076.1516       0.0000  core_DW_mult_pipe_J1_16
+u_conv/u_P2/genblk1[0].u_mult_pipe/U1
+                                    4072.0626      0.7    3208.0860     863.9766       0.0000  core_DW_mult_pipe_J1_17
+u_conv/u_P2/genblk1[1].u_mult_pipe/U1
+                                    4078.8522      0.7    3182.6250     896.2272       0.0000  core_DW_mult_pipe_J1_18
+u_conv/u_P2/genblk1[2].u_mult_pipe/U1
+                                    4156.9326      0.8    3301.4430     855.4896       0.0000  core_DW_mult_pipe_J1_19
+u_conv/u_P2/genblk1[3].u_mult_pipe/U1
+                                    4732.3512      0.9    3583.2114    1149.1398       0.0000  core_DW_mult_pipe_J1_20
+u_conv/u_P2/genblk1[4].u_mult_pipe/U1
+                                    4552.4268      0.8    3428.7480    1123.6788       0.0000  core_DW_mult_pipe_J1_21
+u_conv/u_P2/genblk1[5].u_mult_pipe/U1
+                                    4676.3370      0.8    3552.6582    1123.6788       0.0000  core_DW_mult_pipe_J1_22
+u_conv/u_P2/genblk1[6].u_mult_pipe/U1
+                                    4581.2826      0.8    3488.1570    1093.1256       0.0000  core_DW_mult_pipe_J1_23
+u_conv/u_P2/genblk1[7].u_mult_pipe/U1
+                                    4416.6348      0.8    3299.7456    1116.8892       0.0000  core_DW_mult_pipe_J1_24
+u_conv/u_P2/genblk1[8].u_mult_pipe/U1
+                                    4083.9444      0.7    3128.3082     955.6362       0.0000  core_DW_mult_pipe_J1_25
+u_conv/u_P3/genblk1[0].u_mult_pipe/U1
+                                    4024.5354      0.7    3180.9276     843.6078       0.0000  core_DW_mult_pipe_J1_26
+u_conv/u_P3/genblk1[1].u_mult_pipe/U1
+                                    4168.8144      0.8    3236.9418     931.8726       0.0000  core_DW_mult_pipe_J1_27
+u_conv/u_P3/genblk1[2].u_mult_pipe/U1
+                                    4221.4338      0.8    3308.2326     913.2012       0.0000  core_DW_mult_pipe_J1_28
+u_conv/u_P3/genblk1[3].u_mult_pipe/U1
+                                    4610.1384      0.8    3467.7882    1142.3502       0.0000  core_DW_mult_pipe_J1_29
+u_conv/u_P3/genblk1[4].u_mult_pipe/U1
+                                    4476.0438      0.8    3374.4312    1101.6126       0.0000  core_DW_mult_pipe_J1_30
+u_conv/u_P3/genblk1[5].u_mult_pipe/U1
+                                    4457.3724      0.8    3374.4312    1082.9412       0.0000  core_DW_mult_pipe_J1_31
+u_conv/u_P3/genblk1[6].u_mult_pipe/U1
+                                    4659.3630      0.8    3590.0010    1069.3620       0.0000  core_DW_mult_pipe_J1_32
+u_conv/u_P3/genblk1[7].u_mult_pipe/U1
+                                    4557.5190      0.8    3484.7622    1072.7568       0.0000  core_DW_mult_pipe_J1_33
+u_conv/u_P3/genblk1[8].u_mult_pipe/U1
+                                    4092.4314      0.7    3048.5304    1043.9010       0.0000  core_DW_mult_pipe_J1_34
+--------------------------------  -----------  -------  -----------  -----------  -----------  -----------------------
+Total                                                   200393.3455  103546.4935  247583.0938
+
+1

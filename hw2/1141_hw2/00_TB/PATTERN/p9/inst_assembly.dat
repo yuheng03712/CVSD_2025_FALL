@@ -1,0 +1,16 @@
+#Invalid memory address in fsw
+0000: 7ffe0e13  addi x28, x28, 2047
+0004: 7ffe8e93  addi x29, x29, 2047
+0008: 7fff0f13  addi x30, x30, 2047
+000c: 7ffe0e13  addi x28, x28, 2047
+0010: 7ffe8e93  addi x29, x29, 2047
+0014: 7fff0f13  addi x30, x30, 2047
+0018: d65e26a7  fsw f5, -659(x28)
+001c: 006f2ca7  fsw f6, 25(x30)
+0020: 00410263  beq x2, x4, 4
+0024: 019eaba3  sw x25, 23(x29)
+0028: 00b3a433  slt x8, x7, x11
+002c: a9aea3a7  fsw f26, -1401(x29)
+0030: 00e1a3b3  slt x7, x3, x14
+0034: 001bd8b3  srl x17, x23, x1
+0038: 00000073  eof

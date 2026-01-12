@@ -1,0 +1,16 @@
+#Invalid memory address in lw
+0000: 7ffe0e13  addi x28, x28, 2047
+0004: 7ffe8e93  addi x29, x29, 2047
+0008: 7fff0f13  addi x30, x30, 2047
+000c: 7ffe0e13  addi x28, x28, 2047
+0010: 7ffe8e93  addi x29, x29, 2047
+0014: 7fff0f13  addi x30, x30, 2047
+0018: b8c17817  auipc x16, 0xb8c17
+001c: 74242c03  lw x24, 1858(x8)
+0020: 419c0233  sub x4, x24, x25
+0024: 0170a933  slt x18, x1, x23
+0028: 01815033  srl x0, x2, x24
+002c: 0acf2b07  flw f22, 172(x30)
+0030: eeaa2ba7  fsw f10, -265(x20)
+0034: 6cb0af23  sw x11, 1758(x1)
+0038: 00000073  eof

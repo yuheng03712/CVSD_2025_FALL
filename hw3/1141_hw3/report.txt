@@ -1,0 +1,10 @@
+student ID: r14k41022
+
+Clock Period: 2.8 (ns)
+
+simulation time for tb1: 5874.4 (ns)
+simulation time for tb2: 5961.2 (ns)
+simulation time for tb3: 4393.2 (ns)
+simulation time for tb4: 4435.2 (ns)
+
+Area:   551522.932799   (um^2)

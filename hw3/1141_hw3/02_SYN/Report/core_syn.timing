@@ -1,0 +1,243 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'core' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : core
+Version: U-2022.12
+Date   : Mon Nov  3 00:59:16 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: u_conv/u_P0/add0_r_reg[0]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: R_177 (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  u_conv/u_P0/add0_r_reg[0]/CK (DFFHQX4)                  0.00 #     0.50 r
+  u_conv/u_P0/add0_r_reg[0]/Q (DFFHQX4)                   0.22       0.72 r
+  U6105/Y (NAND2X4)                                       0.09       0.80 f
+  U6106/Y (CLKINVX1)                                      0.12       0.92 r
+  U2768/Y (AOI21X2)                                       0.13       1.05 f
+  U6110/Y (OAI21X2)                                       0.28       1.33 r
+  U6554/Y (CLKINVX1)                                      0.27       1.59 f
+  U6561/Y (OAI21X1)                                       0.30       1.89 r
+  U6564/Y (XNOR2X1)                                       0.41       2.30 r
+  U6565/Y (NOR2X2)                                        0.24       2.54 f
+  U6569/Y (OAI21X1)                                       0.28       2.82 r
+  U6570/Y (AOI21X1)                                       0.15       2.97 f
+  R_177/D (DFFHQX2)                                       0.00       2.97 f
+  data arrival time                                                  2.97
+
+  clock i_clk (rise edge)                                 2.80       2.80
+  clock network delay (ideal)                             0.50       3.30
+  clock uncertainty                                      -0.10       3.20
+  R_177/CK (DFFHQX2)                                      0.00       3.20 r
+  library setup time                                     -0.23       2.97
+  data required time                                                 2.97
+  --------------------------------------------------------------------------
+  data required time                                                 2.97
+  data arrival time                                                 -2.97
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_conv/u_P2/add0_r_reg[0]
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: R_179 (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  u_conv/u_P2/add0_r_reg[0]/CK (DFFHQX4)                  0.00 #     0.50 r
+  u_conv/u_P2/add0_r_reg[0]/Q (DFFHQX4)                   0.22       0.72 r
+  U4561/Y (NAND2X4)                                       0.09       0.80 f
+  U4562/Y (CLKINVX1)                                      0.12       0.92 r
+  U2902/Y (AOI21X2)                                       0.13       1.05 f
+  U4566/Y (OAI21X2)                                       0.28       1.33 r
+  U6518/Y (CLKINVX1)                                      0.27       1.59 f
+  U6525/Y (OAI21X1)                                       0.30       1.89 r
+  U6528/Y (XNOR2X1)                                       0.41       2.30 r
+  U6529/Y (NOR2X2)                                        0.24       2.54 f
+  U6533/Y (OAI21X1)                                       0.28       2.82 r
+  U6534/Y (AOI21X1)                                       0.15       2.97 f
+  R_179/D (DFFHQX2)                                       0.00       2.97 f
+  data arrival time                                                  2.97
+
+  clock i_clk (rise edge)                                 2.80       2.80
+  clock network delay (ideal)                             0.50       3.30
+  clock uncertainty                                      -0.10       3.20
+  R_179/CK (DFFHQX2)                                      0.00       3.20 r
+  library setup time                                     -0.23       2.97
+  data required time                                                 2.97
+  --------------------------------------------------------------------------
+  data required time                                                 2.97
+  data arrival time                                                 -2.97
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: R_127 (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: u_conv/u_P1/genblk1[4].u_mult_pipe/U1/mult_x_1/i_clk_r_REG22_S1
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  R_127/CK (DFFSX4)                                       0.00 #     0.50 r
+  R_127/Q (DFFSX4)                                        0.41       0.91 f
+  U3497/Y (CLKINVX6)                                      0.07       0.98 r
+  U3557/Y (INVX12)                                        0.08       1.06 f
+  U4067/Y (INVX12)                                        0.07       1.13 r
+  U7838/Y (BUFX20)                                        0.15       1.27 r
+  U8125/Y (MXI2X4)                                        0.26       1.54 r
+  u_conv/u_P1/genblk1[4].u_mult_pipe/U1/b[4] (core_DW_mult_pipe_J1_12)
+                                                          0.00       1.54 r
+  u_conv/u_P1/genblk1[4].u_mult_pipe/U1/U177/Y (XNOR2X4)
+                                                          0.24       1.78 f
+  u_conv/u_P1/genblk1[4].u_mult_pipe/U1/U3/Y (OAI22X2)
+                                                          0.23       2.01 r
+  u_conv/u_P1/genblk1[4].u_mult_pipe/U1/U193/S (ADDFX2)
+                                                          0.62       2.63 f
+  u_conv/u_P1/genblk1[4].u_mult_pipe/U1/U197/Y (NAND2X2)
+                                                          0.17       2.79 r
+  u_conv/u_P1/genblk1[4].u_mult_pipe/U1/U200/Y (NAND2X1)
+                                                          0.13       2.92 f
+  u_conv/u_P1/genblk1[4].u_mult_pipe/U1/mult_x_1/i_clk_r_REG22_S1/D (DFFQX2)
+                                                          0.00       2.92 f
+  data arrival time                                                  2.92
+
+  clock i_clk (rise edge)                                 2.80       2.80
+  clock network delay (ideal)                             0.50       3.30
+  clock uncertainty                                      -0.10       3.20
+  u_conv/u_P1/genblk1[4].u_mult_pipe/U1/mult_x_1/i_clk_r_REG22_S1/CK (DFFQX2)
+                                                          0.00       3.20 r
+  library setup time                                     -0.28       2.92
+  data required time                                                 2.92
+  --------------------------------------------------------------------------
+  data required time                                                 2.92
+  data arrival time                                                 -2.92
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_conv/u_P2/genblk1[0].u_mult_pipe/U1/mult_x_1/i_clk_r_REG5_S1
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: R_53 (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  u_conv/u_P2/genblk1[0].u_mult_pipe/U1/mult_x_1/i_clk_r_REG5_S1/CK (DFFHQX4)
+                                                          0.00 #     0.50 r
+  u_conv/u_P2/genblk1[0].u_mult_pipe/U1/mult_x_1/i_clk_r_REG5_S1/Q (DFFHQX4)
+                                                          0.25       0.75 f
+  u_conv/u_P2/genblk1[0].u_mult_pipe/U1/U12/Y (NOR2X4)
+                                                          0.15       0.90 r
+  u_conv/u_P2/genblk1[0].u_mult_pipe/U1/U181/Y (INVX3)
+                                                          0.10       1.00 f
+  u_conv/u_P2/genblk1[0].u_mult_pipe/U1/U182/Y (NOR2X1)
+                                                          0.25       1.25 r
+  u_conv/u_P2/genblk1[0].u_mult_pipe/U1/U185/Y (AOI21X2)
+                                                          0.17       1.42 f
+  u_conv/u_P2/genblk1[0].u_mult_pipe/U1/U188/Y (CLKXOR2X4)
+                                                          0.29       1.71 r
+  u_conv/u_P2/genblk1[0].u_mult_pipe/U1/product[11] (core_DW_mult_pipe_J1_17)
+                                                          0.00       1.71 r
+  U3489/Y (NOR2X6)                                        0.10       1.81 f
+  U4367/Y (NOR2X4)                                        0.18       1.99 r
+  U2870/Y (INVX3)                                         0.08       2.07 f
+  U3476/Y (NOR2X1)                                        0.24       2.32 r
+  U3471/Y (AOI21X2)                                       0.17       2.48 f
+  U3244/Y (XOR2X2)                                        0.22       2.71 r
+  U4400/S (ADDFHX4)                                       0.32       3.02 f
+  R_53/D (DFFHQX2)                                        0.00       3.02 f
+  data arrival time                                                  3.02
+
+  clock i_clk (rise edge)                                 2.80       2.80
+  clock network delay (ideal)                             0.50       3.30
+  clock uncertainty                                      -0.10       3.20
+  R_53/CK (DFFHQX2)                                       0.00       3.20 r
+  library setup time                                     -0.18       3.02
+  data required time                                                 3.02
+  --------------------------------------------------------------------------
+  data required time                                                 3.02
+  data arrival time                                                 -3.02
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: GEN_SRAM[0].u_sram
+              (rising edge-triggered flip-flop clocked by i_clk)
+  Endpoint: u_conv/slide_window_reg[0][2][7]
+            (rising edge-triggered flip-flop clocked by i_clk)
+  Path Group: i_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  core               tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock i_clk (rise edge)                                 0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  GEN_SRAM[0].u_sram/CLK (sram_512x8)                     0.00 #     0.50 r
+  GEN_SRAM[0].u_sram/Q[7] (sram_512x8)                    2.21       2.71 f
+  U3667/Y (INVX8)                                         0.11       2.81 r
+  U2610/Y (OR2X6)                                         0.12       2.93 r
+  U4139/Y (NAND4BX4)                                      0.11       3.04 f
+  u_conv/slide_window_reg[0][2][7]/D (DFFHQX8)            0.00       3.04 f
+  data arrival time                                                  3.04
+
+  clock i_clk (rise edge)                                 2.80       2.80
+  clock network delay (ideal)                             0.50       3.30
+  clock uncertainty                                      -0.10       3.20
+  u_conv/slide_window_reg[0][2][7]/CK (DFFHQX8)           0.00       3.20 r
+  library setup time                                     -0.16       3.04
+  data required time                                                 3.04
+  --------------------------------------------------------------------------
+  data required time                                                 3.04
+  data arrival time                                                 -3.04
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

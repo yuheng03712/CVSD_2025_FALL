@@ -1,0 +1,309 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'bch' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : bch
+Version: U-2022.12
+Date   : Sun Dec  7 23:15:09 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: decoder_inst/output_controller_inst/p2_r0_reg[6]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: decoder_inst/output_controller_inst/output_buffer_2_reg[0][3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/CK (DFFHQX4)
+                                                          0.00 #     0.00 r
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/Q (DFFHQX4)
+                                                          0.21       0.21 r
+  decoder_inst/output_controller_inst/U1430/Y (XOR2X4)
+                                                          0.16       0.38 r
+  decoder_inst/output_controller_inst/U1431/Y (XNOR2X4)
+                                                          0.15       0.53 r
+  decoder_inst/output_controller_inst/U1433/Y (XOR2X4)
+                                                          0.16       0.69 r
+  decoder_inst/output_controller_inst/U77/Y (NAND2X4)     0.12       0.81 f
+  decoder_inst/output_controller_inst/U868/Y (NOR2X8)     0.12       0.93 r
+  decoder_inst/output_controller_inst/U685/Y (NAND4X8)
+                                                          0.11       1.04 f
+  decoder_inst/output_controller_inst/U683/Y (XOR2X4)     0.16       1.20 r
+  decoder_inst/output_controller_inst/U681/Y (INVX12)     0.15       1.35 f
+  decoder_inst/output_controller_inst/U770/Y (BUFX12)     0.15       1.50 f
+  decoder_inst/output_controller_inst/U54/Y (CLKINVX2)
+                                                          0.11       1.61 r
+  decoder_inst/output_controller_inst/U981/Y (NAND2X6)
+                                                          0.26       1.88 f
+  decoder_inst/output_controller_inst/U438/Y (CLKBUFX8)
+                                                          0.73       2.60 f
+  decoder_inst/output_controller_inst/U19064/Y (OAI22XL)
+                                                          0.63       3.24 r
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][3]/D (DFFQX1)
+                                                          0.00       3.24 r
+  data arrival time                                                  3.24
+
+  clock clk (rise edge)                                   3.50       3.50
+  clock network delay (ideal)                             0.00       3.50
+  clock uncertainty                                      -0.10       3.40
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][3]/CK (DFFQX1)
+                                                          0.00       3.40 r
+  library setup time                                     -0.16       3.24
+  data required time                                                 3.24
+  --------------------------------------------------------------------------
+  data required time                                                 3.24
+  data arrival time                                                 -3.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: decoder_inst/output_controller_inst/p2_r0_reg[6]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: decoder_inst/output_controller_inst/output_buffer_2_reg[0][4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/CK (DFFHQX4)
+                                                          0.00 #     0.00 r
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/Q (DFFHQX4)
+                                                          0.21       0.21 r
+  decoder_inst/output_controller_inst/U1430/Y (XOR2X4)
+                                                          0.16       0.38 r
+  decoder_inst/output_controller_inst/U1431/Y (XNOR2X4)
+                                                          0.15       0.53 r
+  decoder_inst/output_controller_inst/U1433/Y (XOR2X4)
+                                                          0.16       0.69 r
+  decoder_inst/output_controller_inst/U77/Y (NAND2X4)     0.12       0.81 f
+  decoder_inst/output_controller_inst/U868/Y (NOR2X8)     0.12       0.93 r
+  decoder_inst/output_controller_inst/U685/Y (NAND4X8)
+                                                          0.11       1.04 f
+  decoder_inst/output_controller_inst/U683/Y (XOR2X4)     0.16       1.20 r
+  decoder_inst/output_controller_inst/U681/Y (INVX12)     0.15       1.35 f
+  decoder_inst/output_controller_inst/U770/Y (BUFX12)     0.15       1.50 f
+  decoder_inst/output_controller_inst/U54/Y (CLKINVX2)
+                                                          0.11       1.61 r
+  decoder_inst/output_controller_inst/U981/Y (NAND2X6)
+                                                          0.26       1.88 f
+  decoder_inst/output_controller_inst/U438/Y (CLKBUFX8)
+                                                          0.73       2.60 f
+  decoder_inst/output_controller_inst/U19063/Y (OAI22XL)
+                                                          0.63       3.24 r
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][4]/D (DFFQX1)
+                                                          0.00       3.24 r
+  data arrival time                                                  3.24
+
+  clock clk (rise edge)                                   3.50       3.50
+  clock network delay (ideal)                             0.00       3.50
+  clock uncertainty                                      -0.10       3.40
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][4]/CK (DFFQX1)
+                                                          0.00       3.40 r
+  library setup time                                     -0.16       3.24
+  data required time                                                 3.24
+  --------------------------------------------------------------------------
+  data required time                                                 3.24
+  data arrival time                                                 -3.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: decoder_inst/output_controller_inst/p2_r0_reg[6]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: decoder_inst/output_controller_inst/output_buffer_2_reg[0][5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/CK (DFFHQX4)
+                                                          0.00 #     0.00 r
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/Q (DFFHQX4)
+                                                          0.21       0.21 r
+  decoder_inst/output_controller_inst/U1430/Y (XOR2X4)
+                                                          0.16       0.38 r
+  decoder_inst/output_controller_inst/U1431/Y (XNOR2X4)
+                                                          0.15       0.53 r
+  decoder_inst/output_controller_inst/U1433/Y (XOR2X4)
+                                                          0.16       0.69 r
+  decoder_inst/output_controller_inst/U77/Y (NAND2X4)     0.12       0.81 f
+  decoder_inst/output_controller_inst/U868/Y (NOR2X8)     0.12       0.93 r
+  decoder_inst/output_controller_inst/U685/Y (NAND4X8)
+                                                          0.11       1.04 f
+  decoder_inst/output_controller_inst/U683/Y (XOR2X4)     0.16       1.20 r
+  decoder_inst/output_controller_inst/U681/Y (INVX12)     0.15       1.35 f
+  decoder_inst/output_controller_inst/U770/Y (BUFX12)     0.15       1.50 f
+  decoder_inst/output_controller_inst/U54/Y (CLKINVX2)
+                                                          0.11       1.61 r
+  decoder_inst/output_controller_inst/U981/Y (NAND2X6)
+                                                          0.26       1.88 f
+  decoder_inst/output_controller_inst/U438/Y (CLKBUFX8)
+                                                          0.73       2.60 f
+  decoder_inst/output_controller_inst/U19062/Y (OAI22XL)
+                                                          0.63       3.24 r
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][5]/D (DFFQX1)
+                                                          0.00       3.24 r
+  data arrival time                                                  3.24
+
+  clock clk (rise edge)                                   3.50       3.50
+  clock network delay (ideal)                             0.00       3.50
+  clock uncertainty                                      -0.10       3.40
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][5]/CK (DFFQX1)
+                                                          0.00       3.40 r
+  library setup time                                     -0.16       3.24
+  data required time                                                 3.24
+  --------------------------------------------------------------------------
+  data required time                                                 3.24
+  data arrival time                                                 -3.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: decoder_inst/output_controller_inst/p2_r0_reg[6]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: decoder_inst/output_controller_inst/output_buffer_2_reg[0][6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/CK (DFFHQX4)
+                                                          0.00 #     0.00 r
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/Q (DFFHQX4)
+                                                          0.21       0.21 r
+  decoder_inst/output_controller_inst/U1430/Y (XOR2X4)
+                                                          0.16       0.38 r
+  decoder_inst/output_controller_inst/U1431/Y (XNOR2X4)
+                                                          0.15       0.53 r
+  decoder_inst/output_controller_inst/U1433/Y (XOR2X4)
+                                                          0.16       0.69 r
+  decoder_inst/output_controller_inst/U77/Y (NAND2X4)     0.12       0.81 f
+  decoder_inst/output_controller_inst/U868/Y (NOR2X8)     0.12       0.93 r
+  decoder_inst/output_controller_inst/U685/Y (NAND4X8)
+                                                          0.11       1.04 f
+  decoder_inst/output_controller_inst/U683/Y (XOR2X4)     0.16       1.20 r
+  decoder_inst/output_controller_inst/U681/Y (INVX12)     0.15       1.35 f
+  decoder_inst/output_controller_inst/U770/Y (BUFX12)     0.15       1.50 f
+  decoder_inst/output_controller_inst/U54/Y (CLKINVX2)
+                                                          0.11       1.61 r
+  decoder_inst/output_controller_inst/U981/Y (NAND2X6)
+                                                          0.26       1.88 f
+  decoder_inst/output_controller_inst/U438/Y (CLKBUFX8)
+                                                          0.73       2.60 f
+  decoder_inst/output_controller_inst/U2126/Y (OAI22XL)
+                                                          0.63       3.24 r
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][6]/D (DFFQX1)
+                                                          0.00       3.24 r
+  data arrival time                                                  3.24
+
+  clock clk (rise edge)                                   3.50       3.50
+  clock network delay (ideal)                             0.00       3.50
+  clock uncertainty                                      -0.10       3.40
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][6]/CK (DFFQX1)
+                                                          0.00       3.40 r
+  library setup time                                     -0.16       3.24
+  data required time                                                 3.24
+  --------------------------------------------------------------------------
+  data required time                                                 3.24
+  data arrival time                                                 -3.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: decoder_inst/output_controller_inst/p2_r0_reg[6]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: decoder_inst/output_controller_inst/output_buffer_2_reg[0][7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  bch                tsmc13_wl10           slow
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/CK (DFFHQX4)
+                                                          0.00 #     0.00 r
+  decoder_inst/output_controller_inst/p2_r0_reg[6]/Q (DFFHQX4)
+                                                          0.21       0.21 r
+  decoder_inst/output_controller_inst/U1430/Y (XOR2X4)
+                                                          0.16       0.38 r
+  decoder_inst/output_controller_inst/U1431/Y (XNOR2X4)
+                                                          0.15       0.53 r
+  decoder_inst/output_controller_inst/U1433/Y (XOR2X4)
+                                                          0.16       0.69 r
+  decoder_inst/output_controller_inst/U77/Y (NAND2X4)     0.12       0.81 f
+  decoder_inst/output_controller_inst/U868/Y (NOR2X8)     0.12       0.93 r
+  decoder_inst/output_controller_inst/U685/Y (NAND4X8)
+                                                          0.11       1.04 f
+  decoder_inst/output_controller_inst/U683/Y (XOR2X4)     0.16       1.20 r
+  decoder_inst/output_controller_inst/U681/Y (INVX12)     0.15       1.35 f
+  decoder_inst/output_controller_inst/U770/Y (BUFX12)     0.15       1.50 f
+  decoder_inst/output_controller_inst/U54/Y (CLKINVX2)
+                                                          0.11       1.61 r
+  decoder_inst/output_controller_inst/U981/Y (NAND2X6)
+                                                          0.26       1.88 f
+  decoder_inst/output_controller_inst/U438/Y (CLKBUFX8)
+                                                          0.73       2.60 f
+  decoder_inst/output_controller_inst/U2316/Y (OAI22XL)
+                                                          0.63       3.24 r
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][7]/D (DFFQX1)
+                                                          0.00       3.24 r
+  data arrival time                                                  3.24
+
+  clock clk (rise edge)                                   3.50       3.50
+  clock network delay (ideal)                             0.00       3.50
+  clock uncertainty                                      -0.10       3.40
+  decoder_inst/output_controller_inst/output_buffer_2_reg[0][7]/CK (DFFQX1)
+                                                          0.00       3.40 r
+  library setup time                                     -0.16       3.24
+  data required time                                                 3.24
+  --------------------------------------------------------------------------
+  data required time                                                 3.24
+  data arrival time                                                 -3.24
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

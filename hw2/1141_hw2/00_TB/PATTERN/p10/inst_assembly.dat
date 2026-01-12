@@ -1,0 +1,150 @@
+0000: 7ffe0e13  addi x28, x28, 2047
+0004: 7ffe8e93  addi x29, x29, 2047
+0008: 7fff0f13  addi x30, x30, 2047
+000c: 7ffe0e13  addi x28, x28, 2047
+0010: 7ffe8e93  addi x29, x29, 2047
+0014: 7fff0f13  addi x30, x30, 2047
+0018: d04180e7  jalr x1, x3, -764
+001c: e00110d3  fclass.s x1, f2
+0020: 051f2183  lw x3, 81(x30)
+0024: 320f2e27  fsw f0, 828(x30)
+0028: 1bdea003  lw x0, 445(x29)
+002c: 3a2e2ba7  fsw f2, 951(x28)
+0030: adf101e7  jalr x3, x2, -1313
+0034: 400000b3  sub x1, x0, x0
+0038: 082000d3  fsub.s f1, f0, f2
+003c: 362f2ca7  fsw f2, 889(x30)
+0040: 9b359097  auipc x1, 0x9b359
+0044: 101f2727  fsw f1, 270(x30)
+0048: 0030a033  slt x0, x1, x3
+004c: 001021b3  slt x3, x0, x1
+0050: 00cf2107  flw f2, 12(x30)
+0054: 003ea923  sw x3, 18(x29)
+0058: ba300167  jalr x2, x0, -1117
+005c: 3e3f2f27  fsw f3, 1022(x30)
+0060: 2a2eaf27  fsw f2, 702(x29)
+0064: 082101d3  fsub.s f3, f2, f2
+0068: b1c3e197  auipc x3, 0xb1c3e
+006c: 103000d3  fmul.s f1, f0, f3
+0070: 861fc017  auipc x0, 0x861fc
+0074: 08000053  fsub.s f0, f0, f0
+0078: 115f2003  lw x0, 277(x30)
+007c: 1eeea017  auipc x0, 0x1eeea
+0080: 385e2183  lw x3, 901(x28)
+0084: 13bf2107  flw f2, 315(x30)
+0088: 9e0bf017  auipc x0, 0x9e0bf
+008c: 083181d3  fsub.s f3, f3, f3
+0090: 00015133  srl x2, x2, x0
+0094: 40100133  sub x2, x0, x1
+0098: 71a8c117  auipc x2, 0x71a8c
+009c: 400000b3  sub x1, x0, x0
+00a0: 57500193  addi x3, x0, 1397
+00a4: 10a18067  jalr x0, x3, 266
+00a8: 0001d0b3  srl x1, x3, x0
+00ac: 2e0f24a7  fsw f0, 745(x30)
+00b0: 262f2fa7  fsw f2, 639(x30)
+00b4: 081081d3  fsub.s f3, f1, f1
+00b8: 00215033  srl x0, x2, x2
+00bc: 10000153  fmul.s f2, f0, f0
+00c0: 382e23a3  sw x2, 903(x28)
+00c4: 0030d033  srl x0, x1, x3
+00c8: 2a06c197  auipc x3, 0x2a06c
+00cc: 3acea187  flw f3, 940(x29)
+00d0: 0010a033  slt x0, x1, x1
+00d4: 10200053  fmul.s f0, f0, f2
+00d8: 40318033  sub x0, x3, x3
+00dc: 0020a133  slt x2, x1, x2
+00e0: 445180e7  jalr x1, x3, 1093
+00e4: 3bcf2083  lw x1, 956(x30)
+00e8: 19ff2083  lw x1, 415(x30)
+00ec: 00202133  slt x2, x0, x2
+00f0: 5d3000e7  jalr x1, x0, 1491
+00f4: 8a508193  addi x3, x1, -1883
+00f8: e0019153  fclass.s x2, f3
+00fc: 063e2d27  fsw f3, 122(x28)
+0100: 001021b3  slt x3, x0, x1
+0104: 000151b3  srl x3, x2, x0
+0108: 140ea4a7  fsw f0, 329(x29)
+010c: 400100b3  sub x1, x2, x0
+0110: 607101e7  jalr x3, x2, 1543
+0114: 402180b3  sub x1, x3, x2
+0118: 080080d3  fsub.s f1, f1, f0
+011c: 58d18013  addi x0, x3, 1421
+0120: 08108053  fsub.s f0, f1, f1
+0124: 10000053  fmul.s f0, f0, f0
+0128: e0019153  fclass.s x2, f3
+012c: 042eac23  sw x2, 88(x29)
+0130: 003e2083  lw x1, 3(x28)
+0134: 2e0e26a7  fsw f0, 749(x28)
+0138: 320ea7a3  sw x0, 815(x29)
+013c: 2c0ea823  sw x0, 720(x29)
+0140: f1810167  jalr x2, x2, -232
+0144: 282ea087  flw f1, 642(x29)
+0148: 402000b3  sub x1, x0, x2
+014c: 0c000013  addi x0, x0, 192
+0150: 0afea183  lw x3, 175(x29)
+0154: 40018033  sub x0, x3, x0
+0158: 0020a133  slt x2, x1, x2
+015c: 002150b3  srl x1, x2, x2
+0160: 40008033  sub x0, x1, x0
+0164: 003120b3  slt x1, x2, x3
+0168: 2abf2003  lw x0, 683(x30)
+016c: 173ea087  flw f1, 371(x29)
+0170: 10118153  fmul.s f2, f3, f1
+0174: 25dea183  lw x3, 605(x29)
+0178: 0031a1b3  slt x3, x3, x3
+017c: 103081d3  fmul.s f3, f1, f3
+0180: e00091d3  fclass.s x3, f1
+0184: 08300153  fsub.s f2, f0, f3
+0188: 096e2187  flw f3, 150(x28)
+018c: 080001d3  fsub.s f3, f0, f0
+0190: c5200113  addi x2, x0, -942
+0194: 0a0f2187  flw f3, 160(x30)
+0198: 222e2ca3  sw x2, 569(x28)
+019c: 1a2f2827  fsw f2, 432(x30)
+01a0: 08218153  fsub.s f2, f3, f2
+01a4: 681001e7  jalr x3, x0, 1665
+01a8: a48cf097  auipc x1, 0xa48cf
+01ac: 100181d3  fmul.s f3, f3, f0
+01b0: 88a2d117  auipc x2, 0x88a2d
+01b4: 2eeea007  flw f0, 750(x29)
+01b8: 8642c097  auipc x1, 0x8642c
+01bc: c57e8197  auipc x3, 0xc57e8
+01c0: a92080e7  jalr x1, x1, -1390
+01c4: e0001153  fclass.s x2, f0
+01c8: 15e00167  jalr x2, x0, 350
+01cc: ce418113  addi x2, x3, -796
+01d0: 082100d3  fsub.s f1, f2, f2
+01d4: 083001d3  fsub.s f3, f0, f3
+01d8: 52308093  addi x1, x1, 1315
+01dc: 580001e7  jalr x3, x0, 1408
+01e0: 0031d0b3  srl x1, x3, x3
+01e4: e0019153  fclass.s x2, f3
+01e8: de5b7017  auipc x0, 0xde5b7
+01ec: 3e2e2923  sw x2, 1010(x28)
+01f0: 143f2427  fsw f3, 328(x30)
+01f4: 0021a1b3  slt x3, x3, x2
+01f8: 5e3081e7  jalr x3, x1, 1507
+01fc: 93000013  addi x0, x0, -1744
+0200: 40008033  sub x0, x1, x0
+0204: e00111d3  fclass.s x3, f2
+0208: 093ea083  lw x1, 147(x29)
+020c: 0010a1b3  slt x3, x1, x1
+0210: 10100053  fmul.s f0, f0, f1
+0214: 401001b3  sub x3, x0, x1
+0218: 08208053  fsub.s f0, f1, f2
+021c: 400001b3  sub x3, x0, x0
+0220: 68018193  addi x3, x3, 1664
+0224: e0001053  fclass.s x0, f0
+0228: 003021b3  slt x3, x0, x3
+022c: 00102033  slt x0, x0, x1
+0230: 00005133  srl x2, x0, x0
+0234: 401001b3  sub x3, x0, x1
+0238: 32cf2083  lw x1, 812(x30)
+023c: 082181d3  fsub.s f3, f3, f2
+0240: e00191d3  fclass.s x3, f3
+0244: e0019053  fclass.s x0, f3
+0248: 3f6f2003  lw x0, 1014(x30)
+024c: 0020a133  slt x2, x1, x2
+0250: 3e0ea6a7  fsw f0, 1005(x29)
+0254: 00000073  eof

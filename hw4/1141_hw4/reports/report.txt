@@ -1,0 +1,15 @@
+StudentID: r14k41022 
+Clock period:  5.0 (ns)
+Area:  26199.369325 (um^2)
+--------------------
+f1 time: 5220 (ns)
+f1 power: 2.560 (mW)
+--------------------
+f2 time: 5220 (ns)
+f2 power: 2.653 (mW)
+--------------------
+f3 time: 5220 (ns)
+f3 power: 0.9818  (mW)
+--------------------
+f4 time: 5220 (ns)
+f4 power: 1.949  (mW)

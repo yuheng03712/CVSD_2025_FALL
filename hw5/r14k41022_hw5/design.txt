@@ -1,0 +1,3 @@
+StudentID        :  r14k41022
+Clock period (ns):  3.5
+(For post-layout simulation)
