@@ -1,5 +1,5 @@
 # CVSD_2025_FALL
-Computer-Aided VLSI System Design,2025 FALL
+Computer-Aided VLSI System Design,NTU,2025 FALL
 
 Midterm exam:
 * average: 59.9
